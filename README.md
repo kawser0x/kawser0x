@@ -8,37 +8,27 @@ I study software engineering at **Metropolitan University** in Sylhet, Banglades
 
 ## Tools I use
 
-### Frontend development
+I build interfaces with React, Next.js and TypeScript. On the backend, I work with Node.js, Express and PHP, and use MongoDB, MySQL and PostgreSQL for storage.
 
-I built the [faculty directory](https://github.com/kawser0x/Unity-Grid/commit/9ec7fddbb69a60288cbc1c83b98174f5a17f37fc) for Unity-Grid with my team.
-
+**Frontend**<br>
 <img src="./badges/react.svg" alt="React" height="40">
 <img src="./badges/next.svg" alt="Next.js" height="40">
 <img src="./badges/html5.svg" alt="HTML" height="40">
 <img src="./badges/css3.svg" alt="CSS" height="40">
 <img src="./badges/tailwindcss.svg" alt="Tailwind CSS" height="40">
 
-### Backend development
-
-My [booking logic](https://github.com/kawser0x/EventSphere/blob/51d52699e15af9c85c840d2cc9a9ae9ee65ef7fb/backend/src/Repositories/BookingRepository.php) recognizes retries so one request doesn’t reserve two seats.
-
+**Backend**<br>
 <img src="./badges/nodejs.svg" alt="Node.js" height="40">
 <img src="./badges/express.svg" alt="Express" height="40">
 <img src="./badges/php.svg" alt="PHP" height="40">
 <img src="./badges/socket.svg" alt="Socket.IO" height="40">
 
-### Databases
-
-I wrote [five SQL tests](https://github.com/kawser0x/Portfolio/blob/main/public/examples/booking-inventory.test.mjs) to check how bookings affect availability.
-
+**Databases**<br>
 <img src="./badges/mongodb.svg" alt="MongoDB" height="40">
 <img src="./badges/mysql.svg" alt="MySQL" height="40">
 <img src="./badges/postgresql.svg" alt="PostgreSQL" height="40">
 
-### Programming languages
-
-I use Python for the [CampusChat server](https://github.com/kawser0x/CampusChat/blob/HEAD/server.py) and C++ for algorithm practice.
-
+**Languages**<br>
 <img src="./badges/javascript.svg" alt="JavaScript" height="40">
 <img src="./badges/typescript.svg" alt="TypeScript" height="40">
 <img src="./badges/cplusplus.svg" alt="C++" height="40">
@@ -46,10 +36,7 @@ I use Python for the [CampusChat server](https://github.com/kawser0x/CampusChat/
 <img src="./badges/c.svg" alt="C" height="40">
 <img src="./badges/java.svg" alt="Java" height="40">
 
-### Development tools
-
-I use GitHub Actions to [refresh these charts](https://github.com/kawser0x/kawser0x/blob/main/.github/workflows/profile.yml) every hour.
-
+**Tools**<br>
 <img src="./badges/git.svg" alt="Git" height="40">
 <img src="./badges/github.svg" alt="GitHub" height="40">
 <img src="./badges/vscode.svg" alt="VS Code" height="40">
