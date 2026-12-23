@@ -66,16 +66,34 @@ async function github() {
     throw new Error('Incomplete calendar');
 
   const {total,current,longest} = streaks(days);
-  const items = [label(24,34,'GitHub',21,mint,'start',700),
-    label(676,33,'Jan 2024 – ' + today,16,muted,'end')];
   const duration = n => n + (n === 1 ? ' day' : ' days');
-  [[total,'Total contributions'],[duration(current),'Current streak'],[duration(longest),'Longest streak']]
-    .forEach(([value,name],i) => {
-      const x = 120 + i*230;
-      items.push(label(x,84,value,30,i===1 ? mint : '#f4f8ff','middle',700),
-        label(x,108,name,17,muted,'middle'));
-    });
-  items.push(bar(24,130,652,1,'#314452'),label(24,160,'Monthly contributions',17,'#f4f8ff'));
+  const title = `GitHub · ${total} contributions · Current streak ${duration(current)} · Longest streak ${duration(longest)}`;
+  const stamp = new Date(today).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'});
+  const items = [`<defs>
+    <linearGradient id="night" x2="1" y2=".65"><stop stop-color="#13273a"/><stop offset="1" stop-color="#091520"/></linearGradient>
+    <linearGradient id="active" x2=".9" y2="1"><stop stop-color="#153f43"/><stop offset="1" stop-color="#0d2933"/></linearGradient>
+    <linearGradient id="bars" x2="0" y2="1"><stop stop-color="#7bbaff"/><stop offset="1" stop-color="#346bc4"/></linearGradient>
+    <linearGradient id="latest" x2="0" y2="1"><stop stop-color="#82ffda"/><stop offset="1" stop-color="#0fa997"/></linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="699" height="411" rx="16" fill="url(#night)" stroke="#263c50"/>
+  <g transform="translate(24 18)" fill="none" stroke="${mint}" stroke-width="2.5" stroke-linecap="round">
+    <path d="M5 5v14M5 15Q18 15 18 6"/><circle cx="5" cy="4" r="3" fill="#112638"/><circle cx="18" cy="4" r="3" fill="#112638"/><circle cx="5" cy="20" r="3" fill="#112638"/>
+  </g>`, label(58,38,'GitHub activity',23,'#f3f8ff','start',700),
+    label(676,37,'Jan 2024 – '+stamp,17,muted,'end')];
+
+  const stats = [
+    ['Total contributions',total.toLocaleString('en-US'),blue,'<circle cx="12" cy="12" r="5"/><path d="M1 12h6m10 0h6"/>'],
+    ['Current streak',duration(current),mint,'<path d="M13 2c0 6-5 6-5 11-2-1-2-3-2-4-6 8 1 13 6 13s9-4 8-10c-1-4-4-7-7-10Z"/><path d="M10 21c-3-3 2-5 2-8 5 5 3 7 2 8"/>'],
+    ['Longest streak',duration(longest),'#ffcb75','<path d="M6 3h12v6a6 6 0 0 1-12 0ZM6 5H2q0 7 5 7m11-7h4q0 7-5 7m-5 3v6m-5 0h10"/>']
+  ];
+  stats.forEach(([name,value,color,icon],i)=>{
+    const x = 130 + i*220;
+    items.push(`<rect x="${x-106}" y="60" width="212" height="134" rx="14" fill="${i===1?'url(#active)':'#122638'}" stroke="${color}" stroke-opacity="${i === 1 ? 0.65 : 0.22}"/>
+      <circle cx="${x}" cy="88" r="19" fill="${color}" fill-opacity=".1"/>
+      <g transform="translate(${x-12} 76)" fill="none" stroke="${color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">${icon}</g>`,
+      label(x,146,value,35,color,'middle',700),label(x,176,name,18,'#deebf7','middle'));
+  });
+
   const months = new Map();
   for (const {date,count} of days) {
     const key = date.slice(0,7);
@@ -83,13 +101,20 @@ async function github() {
   }
   const recent = [...months].slice(-12);
   const max = Math.max(1,...recent.map(([,n])=>n));
+  items.push(label(24,232,'Monthly contributions',20,'#f3f8ff','start',700),
+    label(676,232,'Last 12 months',16,muted,'end'));
+  for (const y of [270,302,334,366]) {
+    items.push(`<path d="M24 ${y}H676" stroke="#203446" stroke-dasharray="${y===366?'none':'3 5'}"/>`);
+  }
   recent.forEach(([month,n],i)=>{
-    const x = 53 + i*54, h = Math.round(n/max*94);
+    const x = 53 + i*54, h = Math.round(n/max*96);
     const name = new Date(month + '-01').toLocaleString('en',{month:'short', timeZone:'UTC'});
-    items.push(bar(x-16,284-h,32,h || 2,n ? mint : '#415568'),
-      label(x,275-h,n,15,'#f4f8ff','middle'),label(x,310,name,15,muted,'middle'));
+    const latest = i === recent.length-1;
+    items.push(bar(x-15,366-h,30,h,latest?'url(#latest)':'url(#bars)'),
+      label(x,358-h,n,17,latest?mint:'#e1eeff','middle',700),
+      label(x,392,name,17,latest?mint:muted,'middle',latest?700:500));
   });
-  return card(700,332,`GitHub · ${total} contributions · Current streak ${duration(current)} · Longest streak ${duration(longest)}`,items);
+  return card(700,412,title,items);
 }
 
 async function languageChart() {

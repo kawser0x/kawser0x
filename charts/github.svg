@@ -1,52 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="700" height="332" viewBox="0 0 700 332" role="img" aria-label="GitHub · 528 contributions · Current streak 10 days · Longest streak 10 days">
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="412" viewBox="0 0 700 412" role="img" aria-label="GitHub · 528 contributions · Current streak 10 days · Longest streak 10 days">
 <title>GitHub · 528 contributions · Current streak 10 days · Longest streak 10 days</title>
 <rect width="100%" height="100%" rx="16" fill="#0e1d2a"/>
 <g font-family="Arial, sans-serif">
-<text x="24" y="34" font-size="21" fill="#56e4c4" text-anchor="start" font-weight="700">GitHub</text>
-<text x="676" y="33" font-size="16" fill="#b0c4d5" text-anchor="end" font-weight="500">Jan 2024 – 2026-12-23</text>
-<text x="120" y="84" font-size="30" fill="#f4f8ff" text-anchor="middle" font-weight="700">528</text>
-<text x="120" y="108" font-size="17" fill="#b0c4d5" text-anchor="middle" font-weight="500">Total contributions</text>
-<text x="350" y="84" font-size="30" fill="#56e4c4" text-anchor="middle" font-weight="700">10 days</text>
-<text x="350" y="108" font-size="17" fill="#b0c4d5" text-anchor="middle" font-weight="500">Current streak</text>
-<text x="580" y="84" font-size="30" fill="#f4f8ff" text-anchor="middle" font-weight="700">10 days</text>
-<text x="580" y="108" font-size="17" fill="#b0c4d5" text-anchor="middle" font-weight="500">Longest streak</text>
-<rect x="24" y="130" width="652" height="1" rx="4" fill="#314452"/>
-<text x="24" y="160" font-size="17" fill="#f4f8ff" text-anchor="start" font-weight="500">Monthly contributions</text>
-<rect x="37" y="255" width="32" height="29" rx="4" fill="#56e4c4"/>
-<text x="53" y="246" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="500">47</text>
-<text x="53" y="310" font-size="15" fill="#b0c4d5" text-anchor="middle" font-weight="500">Jan</text>
-<rect x="91" y="264" width="32" height="20" rx="4" fill="#56e4c4"/>
-<text x="107" y="255" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="500">32</text>
-<text x="107" y="310" font-size="15" fill="#b0c4d5" text-anchor="middle" font-weight="500">Feb</text>
-<rect x="145" y="267" width="32" height="17" rx="4" fill="#56e4c4"/>
-<text x="161" y="258" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="500">28</text>
-<text x="161" y="310" font-size="15" fill="#b0c4d5" text-anchor="middle" font-weight="500">Mar</text>
-<rect x="199" y="265" width="32" height="19" rx="4" fill="#56e4c4"/>
-<text x="215" y="256" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="500">31</text>
-<text x="215" y="310" font-size="15" fill="#b0c4d5" text-anchor="middle" font-weight="500">Apr</text>
-<rect x="253" y="272" width="32" height="12" rx="4" fill="#56e4c4"/>
-<text x="269" y="263" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="500">20</text>
-<text x="269" y="310" font-size="15" fill="#b0c4d5" text-anchor="middle" font-weight="500">May</text>
-<rect x="307" y="282" width="32" height="2" rx="4" fill="#56e4c4"/>
-<text x="323" y="273" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="500">4</text>
-<text x="323" y="310" font-size="15" fill="#b0c4d5" text-anchor="middle" font-weight="500">Jun</text>
-<rect x="361" y="262" width="32" height="22" rx="4" fill="#56e4c4"/>
-<text x="377" y="253" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="500">36</text>
-<text x="377" y="310" font-size="15" fill="#b0c4d5" text-anchor="middle" font-weight="500">Jul</text>
-<rect x="415" y="252" width="32" height="32" rx="4" fill="#56e4c4"/>
-<text x="431" y="243" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="500">52</text>
-<text x="431" y="310" font-size="15" fill="#b0c4d5" text-anchor="middle" font-weight="500">Aug</text>
-<rect x="469" y="247" width="32" height="37" rx="4" fill="#56e4c4"/>
-<text x="485" y="238" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="500">60</text>
-<text x="485" y="310" font-size="15" fill="#b0c4d5" text-anchor="middle" font-weight="500">Sep</text>
-<rect x="523" y="275" width="32" height="9" rx="4" fill="#56e4c4"/>
-<text x="539" y="266" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="500">15</text>
-<text x="539" y="310" font-size="15" fill="#b0c4d5" text-anchor="middle" font-weight="500">Oct</text>
-<rect x="577" y="273" width="32" height="11" rx="4" fill="#56e4c4"/>
-<text x="593" y="264" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="500">18</text>
-<text x="593" y="310" font-size="15" fill="#b0c4d5" text-anchor="middle" font-weight="500">Nov</text>
-<rect x="631" y="190" width="32" height="94" rx="4" fill="#56e4c4"/>
-<text x="647" y="181" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="500">154</text>
-<text x="647" y="310" font-size="15" fill="#b0c4d5" text-anchor="middle" font-weight="500">Dec</text>
+<defs>
+    <linearGradient id="night" x2="1" y2=".65"><stop stop-color="#13273a"/><stop offset="1" stop-color="#091520"/></linearGradient>
+    <linearGradient id="active" x2=".9" y2="1"><stop stop-color="#153f43"/><stop offset="1" stop-color="#0d2933"/></linearGradient>
+    <linearGradient id="bars" x2="0" y2="1"><stop stop-color="#7bbaff"/><stop offset="1" stop-color="#346bc4"/></linearGradient>
+    <linearGradient id="latest" x2="0" y2="1"><stop stop-color="#82ffda"/><stop offset="1" stop-color="#0fa997"/></linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="699" height="411" rx="16" fill="url(#night)" stroke="#263c50"/>
+  <g transform="translate(24 18)" fill="none" stroke="#56e4c4" stroke-width="2.5" stroke-linecap="round">
+    <path d="M5 5v14M5 15Q18 15 18 6"/><circle cx="5" cy="4" r="3" fill="#112638"/><circle cx="18" cy="4" r="3" fill="#112638"/><circle cx="5" cy="20" r="3" fill="#112638"/>
+  </g>
+<text x="58" y="38" font-size="23" fill="#f3f8ff" text-anchor="start" font-weight="700">GitHub activity</text>
+<text x="676" y="37" font-size="17" fill="#b0c4d5" text-anchor="end" font-weight="500">Jan 2024 – Dec 23, 2026</text>
+<rect x="24" y="60" width="212" height="134" rx="14" fill="#122638" stroke="#82baff" stroke-opacity="0.22"/>
+      <circle cx="130" cy="88" r="19" fill="#82baff" fill-opacity=".1"/>
+      <g transform="translate(118 76)" fill="none" stroke="#82baff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="5"/><path d="M1 12h6m10 0h6"/></g>
+<text x="130" y="146" font-size="35" fill="#82baff" text-anchor="middle" font-weight="700">528</text>
+<text x="130" y="176" font-size="18" fill="#deebf7" text-anchor="middle" font-weight="500">Total contributions</text>
+<rect x="244" y="60" width="212" height="134" rx="14" fill="url(#active)" stroke="#56e4c4" stroke-opacity="0.65"/>
+      <circle cx="350" cy="88" r="19" fill="#56e4c4" fill-opacity=".1"/>
+      <g transform="translate(338 76)" fill="none" stroke="#56e4c4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M13 2c0 6-5 6-5 11-2-1-2-3-2-4-6 8 1 13 6 13s9-4 8-10c-1-4-4-7-7-10Z"/><path d="M10 21c-3-3 2-5 2-8 5 5 3 7 2 8"/></g>
+<text x="350" y="146" font-size="35" fill="#56e4c4" text-anchor="middle" font-weight="700">10 days</text>
+<text x="350" y="176" font-size="18" fill="#deebf7" text-anchor="middle" font-weight="500">Current streak</text>
+<rect x="464" y="60" width="212" height="134" rx="14" fill="#122638" stroke="#ffcb75" stroke-opacity="0.22"/>
+      <circle cx="570" cy="88" r="19" fill="#ffcb75" fill-opacity=".1"/>
+      <g transform="translate(558 76)" fill="none" stroke="#ffcb75" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M6 3h12v6a6 6 0 0 1-12 0ZM6 5H2q0 7 5 7m11-7h4q0 7-5 7m-5 3v6m-5 0h10"/></g>
+<text x="570" y="146" font-size="35" fill="#ffcb75" text-anchor="middle" font-weight="700">10 days</text>
+<text x="570" y="176" font-size="18" fill="#deebf7" text-anchor="middle" font-weight="500">Longest streak</text>
+<text x="24" y="232" font-size="20" fill="#f3f8ff" text-anchor="start" font-weight="700">Monthly contributions</text>
+<text x="676" y="232" font-size="16" fill="#b0c4d5" text-anchor="end" font-weight="500">Last 12 months</text>
+<path d="M24 270H676" stroke="#203446" stroke-dasharray="3 5"/>
+<path d="M24 302H676" stroke="#203446" stroke-dasharray="3 5"/>
+<path d="M24 334H676" stroke="#203446" stroke-dasharray="3 5"/>
+<path d="M24 366H676" stroke="#203446" stroke-dasharray="none"/>
+<rect x="38" y="337" width="30" height="29" rx="4" fill="url(#bars)"/>
+<text x="53" y="329" font-size="17" fill="#e1eeff" text-anchor="middle" font-weight="700">47</text>
+<text x="53" y="392" font-size="17" fill="#b0c4d5" text-anchor="middle" font-weight="500">Jan</text>
+<rect x="92" y="346" width="30" height="20" rx="4" fill="url(#bars)"/>
+<text x="107" y="338" font-size="17" fill="#e1eeff" text-anchor="middle" font-weight="700">32</text>
+<text x="107" y="392" font-size="17" fill="#b0c4d5" text-anchor="middle" font-weight="500">Feb</text>
+<rect x="146" y="349" width="30" height="17" rx="4" fill="url(#bars)"/>
+<text x="161" y="341" font-size="17" fill="#e1eeff" text-anchor="middle" font-weight="700">28</text>
+<text x="161" y="392" font-size="17" fill="#b0c4d5" text-anchor="middle" font-weight="500">Mar</text>
+<rect x="200" y="347" width="30" height="19" rx="4" fill="url(#bars)"/>
+<text x="215" y="339" font-size="17" fill="#e1eeff" text-anchor="middle" font-weight="700">31</text>
+<text x="215" y="392" font-size="17" fill="#b0c4d5" text-anchor="middle" font-weight="500">Apr</text>
+<rect x="254" y="354" width="30" height="12" rx="4" fill="url(#bars)"/>
+<text x="269" y="346" font-size="17" fill="#e1eeff" text-anchor="middle" font-weight="700">20</text>
+<text x="269" y="392" font-size="17" fill="#b0c4d5" text-anchor="middle" font-weight="500">May</text>
+<rect x="308" y="364" width="30" height="2" rx="4" fill="url(#bars)"/>
+<text x="323" y="356" font-size="17" fill="#e1eeff" text-anchor="middle" font-weight="700">4</text>
+<text x="323" y="392" font-size="17" fill="#b0c4d5" text-anchor="middle" font-weight="500">Jun</text>
+<rect x="362" y="344" width="30" height="22" rx="4" fill="url(#bars)"/>
+<text x="377" y="336" font-size="17" fill="#e1eeff" text-anchor="middle" font-weight="700">36</text>
+<text x="377" y="392" font-size="17" fill="#b0c4d5" text-anchor="middle" font-weight="500">Jul</text>
+<rect x="416" y="334" width="30" height="32" rx="4" fill="url(#bars)"/>
+<text x="431" y="326" font-size="17" fill="#e1eeff" text-anchor="middle" font-weight="700">52</text>
+<text x="431" y="392" font-size="17" fill="#b0c4d5" text-anchor="middle" font-weight="500">Aug</text>
+<rect x="470" y="329" width="30" height="37" rx="4" fill="url(#bars)"/>
+<text x="485" y="321" font-size="17" fill="#e1eeff" text-anchor="middle" font-weight="700">60</text>
+<text x="485" y="392" font-size="17" fill="#b0c4d5" text-anchor="middle" font-weight="500">Sep</text>
+<rect x="524" y="357" width="30" height="9" rx="4" fill="url(#bars)"/>
+<text x="539" y="349" font-size="17" fill="#e1eeff" text-anchor="middle" font-weight="700">15</text>
+<text x="539" y="392" font-size="17" fill="#b0c4d5" text-anchor="middle" font-weight="500">Oct</text>
+<rect x="578" y="355" width="30" height="11" rx="4" fill="url(#bars)"/>
+<text x="593" y="347" font-size="17" fill="#e1eeff" text-anchor="middle" font-weight="700">18</text>
+<text x="593" y="392" font-size="17" fill="#b0c4d5" text-anchor="middle" font-weight="500">Nov</text>
+<rect x="632" y="270" width="30" height="96" rx="4" fill="url(#latest)"/>
+<text x="647" y="262" font-size="17" fill="#56e4c4" text-anchor="middle" font-weight="700">154</text>
+<text x="647" y="392" font-size="17" fill="#56e4c4" text-anchor="middle" font-weight="700">Dec</text>
 </g>
 </svg>
