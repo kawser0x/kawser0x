@@ -8,30 +8,47 @@ I study software engineering at **Metropolitan University** in Sylhet, Banglades
 
 ## Tools I use
 
-<p>
-  <img src="./icons/javascript.svg" width="30" height="30" alt="JavaScript" title="JavaScript">
-  <img src="./icons/typescript.svg" width="30" height="30" alt="TypeScript" title="TypeScript">
-  <img src="./icons/cplusplus.svg" width="30" height="30" alt="C++" title="C++">
-  <img src="./icons/python.svg" width="30" height="30" alt="Python" title="Python">
-  <img src="./icons/react.svg" width="30" height="30" alt="React" title="React">
-  <img src="./icons/tailwindcss.svg" width="30" height="30" alt="Tailwind CSS" title="Tailwind CSS">
-  <img src="./icons/nodejs.svg" width="30" height="30" alt="Node.js" title="Node.js">
-  <img src="./icons/php.svg" width="30" height="30" alt="PHP" title="PHP">
-  <img src="./icons/mongodb.svg" width="30" height="30" alt="MongoDB" title="MongoDB">
-  <img src="./icons/mysql.svg" width="30" height="30" alt="MySQL" title="MySQL">
-  <img src="./icons/postgresql.svg" width="30" height="30" alt="PostgreSQL" title="PostgreSQL">
-  <img src="./icons/git.svg" width="30" height="30" alt="Git" title="Git">
-</p>
+I build interfaces with React, Next.js and TypeScript. On the backend, I work with Node.js, Express and PHP, and use MongoDB, MySQL and PostgreSQL for storage.
 
-I work mainly with React, Next.js, Node.js and Express. I’m learning TypeScript, PHP, MySQL and PostgreSQL, and I practice algorithms in C++.
+**Frontend**<br>
+<img src="./icons/react.svg" alt="" width="21" height="21" align="center"> React &nbsp; · &nbsp;
+<img src="./icons/next.svg" alt="" width="21" height="21" align="center"> Next.js &nbsp; · &nbsp;
+<img src="./icons/html5.svg" alt="" width="21" height="21" align="center"> HTML &nbsp; · &nbsp;
+<img src="./icons/css3.svg" alt="" width="21" height="21" align="center"> CSS &nbsp; · &nbsp;
+<img src="./icons/tailwindcss.svg" alt="" width="21" height="21" align="center"> Tailwind&nbsp;CSS
+
+**Backend**<br>
+<img src="./icons/nodejs.svg" alt="" width="21" height="21" align="center"> Node.js &nbsp; · &nbsp;
+<img src="./icons/express.svg" alt="" width="21" height="21" align="center"> Express &nbsp; · &nbsp;
+<img src="./icons/php.svg" alt="" width="21" height="21" align="center"> PHP &nbsp; · &nbsp;
+<img src="./icons/socket.svg" alt="" width="21" height="21" align="center"> Socket.IO
+
+**Databases**<br>
+<img src="./icons/mongodb.svg" alt="" width="21" height="21" align="center"> MongoDB &nbsp; · &nbsp;
+<img src="./icons/mysql.svg" alt="" width="21" height="21" align="center"> MySQL &nbsp; · &nbsp;
+<img src="./icons/postgresql.svg" alt="" width="21" height="21" align="center"> PostgreSQL
+
+**Languages**<br>
+<img src="./icons/javascript.svg" alt="" width="21" height="21" align="center"> JavaScript &nbsp; · &nbsp;
+<img src="./icons/typescript.svg" alt="" width="21" height="21" align="center"> TypeScript &nbsp; · &nbsp;
+<img src="./icons/cplusplus.svg" alt="" width="21" height="21" align="center"> C++ &nbsp; · &nbsp;
+<img src="./icons/python.svg" alt="" width="21" height="21" align="center"> Python &nbsp; · &nbsp;
+<img src="./icons/c.svg" alt="" width="21" height="21" align="center"> C &nbsp; · &nbsp;
+<img src="./icons/java.svg" alt="" width="21" height="21" align="center"> Java
+
+**Tools**<br>
+<img src="./icons/git.svg" alt="" width="21" height="21" align="center"> Git &nbsp; · &nbsp;
+<img src="./icons/github.svg" alt="" width="21" height="21" align="center"> GitHub &nbsp; · &nbsp;
+<img src="./icons/vscode.svg" alt="" width="21" height="21" align="center"> VS&nbsp;Code &nbsp; · &nbsp;
+<img src="./icons/figma.svg" alt="" width="21" height="21" align="center"> Figma &nbsp; · &nbsp;
+<img src="./icons/intellij.svg" alt="" width="21" height="21" align="center"> IntelliJ&nbsp;IDEA &nbsp; · &nbsp;
+<img src="./icons/sublime.svg" alt="" width="21" height="21" align="center"> Sublime&nbsp;Text
 
 ## Coding activity
 
-<!-- stats:start -->
-- **GitHub** · **166** contributions in the last 28 days through 2026-12-23 · 0 in the previous 28 days
-- **Languages** · JavaScript (15), HTML (14), C++ (3) by primary language of public, non-fork repositories
-- **Codeforces** · **106** problems solved · 999 current rating · 1188 peak rating
-<!-- stats:end -->
+![GitHub contributions, current streak, longest streak and monthly totals](./charts/github.svg)
+
+<img src="./charts/languages.svg" alt="Top primary languages by number of original public repositories" width="345"> <img src="./charts/codeforces.svg" alt="Codeforces problems solved and contest rating history" width="345">
 
 ---
 

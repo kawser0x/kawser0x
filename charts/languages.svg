@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="345" height="212" viewBox="0 0 345 212" role="img" aria-label="JavaScript 15, HTML 14, C++ 3">
+<title>JavaScript 15, HTML 14, C++ 3</title>
+<rect width="100%" height="100%" rx="16" fill="#0e1d2a"/>
+<g font-family="Arial, sans-serif">
+<text x="20" y="31" font-size="18" fill="#56e4c4" text-anchor="start" font-weight="700">Primary languages</text>
+<text x="20" y="53" font-size="13" fill="#b0c4d5" text-anchor="start" font-weight="500">Public repositories excluding forks</text>
+<text x="20" y="85" font-size="15" fill="#f4f8ff" text-anchor="start" font-weight="500">JavaScript</text>
+<text x="325" y="85" font-size="15" fill="#f4f8ff" text-anchor="end" font-weight="500">15</text>
+<rect x="20" y="94" width="305" height="8" rx="4" fill="#253b4c"/>
+<rect x="20" y="94" width="305" height="8" rx="4" fill="#56e4c4"/>
+<text x="20" y="129" font-size="15" fill="#f4f8ff" text-anchor="start" font-weight="500">HTML</text>
+<text x="325" y="129" font-size="15" fill="#f4f8ff" text-anchor="end" font-weight="500">14</text>
+<rect x="20" y="138" width="305" height="8" rx="4" fill="#253b4c"/>
+<rect x="20" y="138" width="285" height="8" rx="4" fill="#82baff"/>
+<text x="20" y="173" font-size="15" fill="#f4f8ff" text-anchor="start" font-weight="500">C++</text>
+<text x="325" y="173" font-size="15" fill="#f4f8ff" text-anchor="end" font-weight="500">3</text>
+<rect x="20" y="182" width="305" height="8" rx="4" fill="#253b4c"/>
+<rect x="20" y="182" width="61" height="8" rx="4" fill="#b9a4ff"/>
+</g>
+</svg>
