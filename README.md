@@ -46,9 +46,9 @@ I build interfaces with React, Next.js and TypeScript. On the backend, I work wi
 
 ## Coding activity
 
-![GitHub contributions, current streak, longest streak and monthly totals](./charts/github.svg)
+![GitHub contributions, current streak, longest streak and monthly totals](./activity/github.svg)
 
-<img src="./charts/languages.svg?v=2" alt="Top primary languages by number of original public repositories" width="345"> <img src="./charts/codeforces.svg?v=2" alt="Codeforces problems solved and contest rating history" width="345">
+<img src="./activity/languages.svg" alt="Top primary languages by number of original public repositories" width="345"> <img src="./activity/codeforces.svg" alt="Codeforces problems solved and contest rating history" width="345">
 
 ---
 

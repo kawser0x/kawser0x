@@ -182,7 +182,7 @@ const jobs = {github, languages:async () => drawLanguages(await languages()), co
 
 const results = await Promise.allSettled(Object.entries(jobs).map(async ([name,render])=>{
   const svg = await render();
-  writeFileSync('charts/'+name+'.svg',svg);
+  writeFileSync('activity/'+name+'.svg',svg);
 }));
 results.forEach((result,i)=>{
   if (result.status === 'rejected') {

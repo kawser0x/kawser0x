@@ -26,8 +26,8 @@ jobs:
       - name: Publish changed figures
         if: success() || failure()
         run: |
-          git diff --quiet -- charts/ && exit 0
+          git diff --quiet -- activity/ && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m "Refresh coding activity" -- charts/
+          git commit -m "Refresh coding activity" -- activity/
           git push
