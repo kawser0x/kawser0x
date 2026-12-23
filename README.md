@@ -11,38 +11,38 @@ I study software engineering at **Metropolitan University** in Sylhet, Banglades
 I build interfaces with React, Next.js and TypeScript. On the backend, I work with Node.js, Express and PHP, and use MongoDB, MySQL and PostgreSQL for storage.
 
 **Frontend**<br>
-<img src="./icons/react.svg" alt="React" height="40">
-<img src="./icons/next.svg" alt="Next.js" height="40">
-<img src="./icons/html5.svg" alt="HTML" height="40">
-<img src="./icons/css3.svg" alt="CSS" height="40">
-<img src="./icons/tailwindcss.svg" alt="Tailwind CSS" height="40">
+<img src="./badges/react.svg" alt="React" height="40">
+<img src="./badges/next.svg" alt="Next.js" height="40">
+<img src="./badges/html5.svg" alt="HTML" height="40">
+<img src="./badges/css3.svg" alt="CSS" height="40">
+<img src="./badges/tailwindcss.svg" alt="Tailwind CSS" height="40">
 
 **Backend**<br>
-<img src="./icons/nodejs.svg" alt="Node.js" height="40">
-<img src="./icons/express.svg" alt="Express" height="40">
-<img src="./icons/php.svg" alt="PHP" height="40">
-<img src="./icons/socket.svg" alt="Socket.IO" height="40">
+<img src="./badges/nodejs.svg" alt="Node.js" height="40">
+<img src="./badges/express.svg" alt="Express" height="40">
+<img src="./badges/php.svg" alt="PHP" height="40">
+<img src="./badges/socket.svg" alt="Socket.IO" height="40">
 
 **Databases**<br>
-<img src="./icons/mongodb.svg" alt="MongoDB" height="40">
-<img src="./icons/mysql.svg" alt="MySQL" height="40">
-<img src="./icons/postgresql.svg" alt="PostgreSQL" height="40">
+<img src="./badges/mongodb.svg" alt="MongoDB" height="40">
+<img src="./badges/mysql.svg" alt="MySQL" height="40">
+<img src="./badges/postgresql.svg" alt="PostgreSQL" height="40">
 
 **Languages**<br>
-<img src="./icons/javascript.svg" alt="JavaScript" height="40">
-<img src="./icons/typescript.svg" alt="TypeScript" height="40">
-<img src="./icons/cplusplus.svg" alt="C++" height="40">
-<img src="./icons/python.svg" alt="Python" height="40">
-<img src="./icons/c.svg" alt="C" height="40">
-<img src="./icons/java.svg" alt="Java" height="40">
+<img src="./badges/javascript.svg" alt="JavaScript" height="40">
+<img src="./badges/typescript.svg" alt="TypeScript" height="40">
+<img src="./badges/cplusplus.svg" alt="C++" height="40">
+<img src="./badges/python.svg" alt="Python" height="40">
+<img src="./badges/c.svg" alt="C" height="40">
+<img src="./badges/java.svg" alt="Java" height="40">
 
 **Tools**<br>
-<img src="./icons/git.svg" alt="Git" height="40">
-<img src="./icons/github.svg" alt="GitHub" height="40">
-<img src="./icons/vscode.svg" alt="VS Code" height="40">
-<img src="./icons/figma.svg" alt="Figma" height="40">
-<img src="./icons/intellij.svg" alt="IntelliJ IDEA" height="40">
-<img src="./icons/sublime.svg" alt="Sublime Text" height="40">
+<img src="./badges/git.svg" alt="Git" height="40">
+<img src="./badges/github.svg" alt="GitHub" height="40">
+<img src="./badges/vscode.svg" alt="VS Code" height="40">
+<img src="./badges/figma.svg" alt="Figma" height="40">
+<img src="./badges/intellij.svg" alt="IntelliJ IDEA" height="40">
+<img src="./badges/sublime.svg" alt="Sublime Text" height="40">
 
 ## Coding activity
 
