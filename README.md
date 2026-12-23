@@ -53,5 +53,3 @@ I build interfaces with React, Next.js and TypeScript. On the backend, I work wi
 ---
 
 **Open to full-time roles, contract work and open-source collaboration.** [Get in touch →](https://portfolio-k-five.vercel.app/contact)
-
-![Daily GitHub contributions over the last year](./charts/heatmap.svg)

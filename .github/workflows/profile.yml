@@ -1,8 +1,7 @@
 name: Refresh profile activity
 on:
   schedule:
-    - cron: '17 2 * * *'
-    - cron: '17 0-1,3-23 * * *'
+    - cron: '17 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -20,15 +19,9 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: 22
-      - name: Refresh hourly heatmap or all daily charts
-        run: |
-          if [[ "$SCHEDULE" == "17 0-1,3-23 * * *" ]]; then
-            node scripts/update-profile.mjs --heatmap-only
-          else
-            node scripts/update-profile.mjs
-          fi
+      - name: Refresh all coding activity charts
+        run: node scripts/update-profile.mjs
         env:
-          SCHEDULE: ${{ github.event.schedule }}
           GITHUB_TOKEN: ${{ github.token }}
       - name: Publish changed figures
         if: success() || failure()
