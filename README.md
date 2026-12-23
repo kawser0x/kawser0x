@@ -11,38 +11,38 @@ I study software engineering at **Metropolitan University** in Sylhet, Banglades
 I build interfaces with React, Next.js and TypeScript. On the backend, I work with Node.js, Express and PHP, and use MongoDB, MySQL and PostgreSQL for storage.
 
 **Frontend**<br>
-<img src="./icons/react.svg" alt="" width="21" height="21" align="center"> React &nbsp; · &nbsp;
-<img src="./icons/next.svg" alt="" width="21" height="21" align="center"> Next.js &nbsp; · &nbsp;
-<img src="./icons/html5.svg" alt="" width="21" height="21" align="center"> HTML &nbsp; · &nbsp;
-<img src="./icons/css3.svg" alt="" width="21" height="21" align="center"> CSS &nbsp; · &nbsp;
-<img src="./icons/tailwindcss.svg" alt="" width="21" height="21" align="center"> Tailwind&nbsp;CSS
+<img src="./icons/react.svg" alt="React" height="40">
+<img src="./icons/next.svg" alt="Next.js" height="40">
+<img src="./icons/html5.svg" alt="HTML" height="40">
+<img src="./icons/css3.svg" alt="CSS" height="40">
+<img src="./icons/tailwindcss.svg" alt="Tailwind CSS" height="40">
 
 **Backend**<br>
-<img src="./icons/nodejs.svg" alt="" width="21" height="21" align="center"> Node.js &nbsp; · &nbsp;
-<img src="./icons/express.svg" alt="" width="21" height="21" align="center"> Express &nbsp; · &nbsp;
-<img src="./icons/php.svg" alt="" width="21" height="21" align="center"> PHP &nbsp; · &nbsp;
-<img src="./icons/socket.svg" alt="" width="21" height="21" align="center"> Socket.IO
+<img src="./icons/nodejs.svg" alt="Node.js" height="40">
+<img src="./icons/express.svg" alt="Express" height="40">
+<img src="./icons/php.svg" alt="PHP" height="40">
+<img src="./icons/socket.svg" alt="Socket.IO" height="40">
 
 **Databases**<br>
-<img src="./icons/mongodb.svg" alt="" width="21" height="21" align="center"> MongoDB &nbsp; · &nbsp;
-<img src="./icons/mysql.svg" alt="" width="21" height="21" align="center"> MySQL &nbsp; · &nbsp;
-<img src="./icons/postgresql.svg" alt="" width="21" height="21" align="center"> PostgreSQL
+<img src="./icons/mongodb.svg" alt="MongoDB" height="40">
+<img src="./icons/mysql.svg" alt="MySQL" height="40">
+<img src="./icons/postgresql.svg" alt="PostgreSQL" height="40">
 
 **Languages**<br>
-<img src="./icons/javascript.svg" alt="" width="21" height="21" align="center"> JavaScript &nbsp; · &nbsp;
-<img src="./icons/typescript.svg" alt="" width="21" height="21" align="center"> TypeScript &nbsp; · &nbsp;
-<img src="./icons/cplusplus.svg" alt="" width="21" height="21" align="center"> C++ &nbsp; · &nbsp;
-<img src="./icons/python.svg" alt="" width="21" height="21" align="center"> Python &nbsp; · &nbsp;
-<img src="./icons/c.svg" alt="" width="21" height="21" align="center"> C &nbsp; · &nbsp;
-<img src="./icons/java.svg" alt="" width="21" height="21" align="center"> Java
+<img src="./icons/javascript.svg" alt="JavaScript" height="40">
+<img src="./icons/typescript.svg" alt="TypeScript" height="40">
+<img src="./icons/cplusplus.svg" alt="C++" height="40">
+<img src="./icons/python.svg" alt="Python" height="40">
+<img src="./icons/c.svg" alt="C" height="40">
+<img src="./icons/java.svg" alt="Java" height="40">
 
 **Tools**<br>
-<img src="./icons/git.svg" alt="" width="21" height="21" align="center"> Git &nbsp; · &nbsp;
-<img src="./icons/github.svg" alt="" width="21" height="21" align="center"> GitHub &nbsp; · &nbsp;
-<img src="./icons/vscode.svg" alt="" width="21" height="21" align="center"> VS&nbsp;Code &nbsp; · &nbsp;
-<img src="./icons/figma.svg" alt="" width="21" height="21" align="center"> Figma &nbsp; · &nbsp;
-<img src="./icons/intellij.svg" alt="" width="21" height="21" align="center"> IntelliJ&nbsp;IDEA &nbsp; · &nbsp;
-<img src="./icons/sublime.svg" alt="" width="21" height="21" align="center"> Sublime&nbsp;Text
+<img src="./icons/git.svg" alt="Git" height="40">
+<img src="./icons/github.svg" alt="GitHub" height="40">
+<img src="./icons/vscode.svg" alt="VS Code" height="40">
+<img src="./icons/figma.svg" alt="Figma" height="40">
+<img src="./icons/intellij.svg" alt="IntelliJ IDEA" height="40">
+<img src="./icons/sublime.svg" alt="Sublime Text" height="40">
 
 ## Coding activity
 
