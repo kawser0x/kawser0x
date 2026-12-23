@@ -29,7 +29,7 @@ I work mainly with React, Next.js, Node.js and Express. I’m learning TypeScrip
 
 <!-- stats:start -->
 - **GitHub** · **166** contributions in the last 28 days through 2026-12-23 · 0 in the previous 28 days
-- **Languages** · [Public repositories](https://github.com/kawser0x?tab=repositories)
+- **Languages** · JavaScript (15), HTML (14), C++ (3) by primary language of public, non-fork repositories
 - **Codeforces** · **106** problems solved · 999 current rating · 1188 peak rating
 <!-- stats:end -->
 
