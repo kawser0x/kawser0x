@@ -38,7 +38,8 @@ ${content.join('\n')}
 }
 
 const endpoint = 'https://portfolio-k-five.vercel.app/api/activity';
-const activity = json(endpoint);
+const heatmapOnly = process.argv.includes('--heatmap-only');
+const activity = heatmapOnly ? null : json(endpoint);
 
 function streaks(days) {
   let run = 0, longest = 0, total = 0, current = 0;
@@ -121,13 +122,40 @@ async function codeforces() {
   ]);
 }
 
+// Read the public profile's rolling window, including its partial first week.
+async function publicCalendar() {
+  const response = await fetch('https://github.com/users/kawser0x/contributions', {
+    headers: {'Accept-Language':'en-US', 'Cache-Control':'no-cache'},
+    signal: AbortSignal.timeout(30000)
+  });
+  if (!response.ok) throw new Error('GitHub calendar HTTP ' + response.status);
+  return parseCalendar(await response.text());
+}
+
+function parseCalendar(html) {
+  const heading = html.match(/<h2\b[^>]*id="js-contribution-activity-description"[^>]*>\s*([\d,]+)\s+contributions?\s+in the last year/i);
+  if (!heading) throw new Error('Missing GitHub calendar total');
+  const total = Number(heading[1].replaceAll(',',''));
+  const counts = new Map();
+  for (const [,id,value] of html.matchAll(/<tool-tip\b[^>]*\bfor="([^"]+)"[^>]*>\s*(No|[\d,]+) contributions? on /gi)) {
+    counts.set(id, value === 'No' ? 0 : Number(value.replaceAll(',','')));
+  }
+  const days = [];
+  for (const [cell,date] of html.matchAll(/<td\b[^>]*\bdata-date="(\d{4}-\d{2}-\d{2})"[^>]*>/g)) {
+    const id = cell.match(/\bid="([^"]+)"/)?.[1];
+    const level = Number(cell.match(/\bdata-level="([0-4])"/)?.[1]);
+    days.push({date,count:counts.get(id),level});
+  }
+  days.sort((a,b)=>a.date.localeCompare(b.date));
+  return {days,total};
+}
+
 async function heatmap() {
-  const {calendar} = await activity;
-  const {days, total} = calendar.data;
+  const {days,total} = await publicCalendar();
   const start = Date.parse(days[0]?.date);
   const end = days.at(-1)?.date;
   const colors = ['#223745','#0e604c','#13956a','#32c78b','#74f5b4'];
-  if (calendar.stale || days.length < 365 || days.length > 371 ||
+  if (days.length < 365 || days.length > 371 ||
       end !== new Date().toISOString().slice(0,10) ||
       days.some(({date,count,level},i) => Date.parse(date) !== start + i*86400000 ||
         !Number.isInteger(count) || count < 0 || !Number.isInteger(level) || !colors[level]) ||
@@ -155,7 +183,7 @@ async function heatmap() {
   return card(700,194,title,items);
 }
 
-const jobs = {github, heatmap, languages:languageChart, codeforces};
+const jobs = heatmapOnly ? {heatmap} : {github, heatmap, languages:languageChart, codeforces};
 const results = await Promise.allSettled(Object.entries(jobs).map(async ([name,render])=>{
   const svg = await render();
   writeFileSync('charts/'+name+'.svg',svg);
