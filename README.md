@@ -1,155 +1,40 @@
-<div align="center">
+![Kawser Ahamad — Full-Stack Developer](./profile-header.svg)
 
-  <!-- Header Banner / Title -->
-  <h1><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=32&pause=1000&color=61DAFB&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%90%8B+I'm+Kawser+Ahamad;Full-Stack+Web+Developer;Building+Modern+Web+Apps;React+%7C+Next.js+%7C+Node.js" alt="Typing SVG" /></h1>
+[**Portfolio**](https://portfolio-k-five.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/kawser-ahamad-09k/) · [Email](mailto:kawserswe@gmail.com) · [Codeforces](https://codeforces.com/profile/kawser0x)
 
-  <p align="center">
-    <strong>Passionate Full-Stack Web Developer</strong> crafting scalable, high-performance, and visually engaging web applications.
-  </p>
+I study software engineering at **Metropolitan University** in Sylhet, Bangladesh. I build web applications for campus communities and event organizers.
 
-  <p align="center">
-    <a href="https://www.linkedin.com/in/kawser-ahamad-09k/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="https://www.facebook.com/2004kawser" target="_blank">
-      <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-    </a>
-    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kawserswe@gmail.com" target="_blank">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-  </p>
+I’m interested in what happens when a connection fails. Can a customer retry a booking without reserving two seats? Can a phone catch up on missed messages when it reconnects to Wi-Fi?
 
-  <br />
+## Selected projects
 
-  <!-- Hero Profile Section -->
-  <table border="0">
-    <tr>
-      <td width="70%" valign="top">
-        <h3>🚀 About Me</h3>
-        <p>
-          I am a dedicated <strong>Full-Stack Web Developer</strong> focused on building web applications that solve real-world problems. With strong expertise in both frontend UI/UX and backend API development, I bridge the gap between design and functionality.
-        </p>
-        <ul>
-          <li>🔭 <strong>Currently working on:</strong> A secure, full-stack Payment Gateway & Transaction System website.</li>
-          <li>🌱 <strong>Exploring:</strong> Next.js App Router, Server Actions, & Microservices.</li>
-          <li>💬 <strong>Ask me about:</strong> React, Node.js, Express, MongoDB, Tailwind CSS, REST APIs.</li>
-          <li>⚡ <strong>Fun Fact:</strong> When I'm not coding, I'm an avid reader & tech enthusiast!</li>
-        </ul>
-      </td>
-      <td width="30%" align="center" valign="middle">
-        <img src="./profile.jpg" alt="Kawser Ahamad" width="180" style="border-radius: 50%; object-fit: cover;" />
-      </td>
-    </tr>
-  </table>
+### [Unity-Grid](https://github.com/kawser0x/Unity-Grid) · Campus coordination
 
-</div>
+Students use Unity-Grid to find clubs, request blood donations and coordinate emergency relief. On this team project, I built [department workspaces](https://github.com/kawser0x/Unity-Grid/commit/dd3069280baac55c2f9c25ed888a5bd353e8d621) and the [faculty directory](https://github.com/kawser0x/Unity-Grid/commit/9ec7fddbb69a60288cbc1c83b98174f5a17f37fc), and improved [dashboards and account reviews](https://github.com/kawser0x/Unity-Grid/commit/7c6fc6ef40a1bb601498a2ab4e40fea60b20dd82).
 
-<hr />
+React · Express · MongoDB · Socket.IO &nbsp; [Live demo ↗](https://unity-grid-qqev.vercel.app/)
 
-## 🛠️ Tech Stack & Skills
+### [EventSphere](https://github.com/kawser0x/EventSphere) · Event booking
 
-### 💻 Frontend Development
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-</p>
+A concert sells seats. A venue reserves dates. I built the [booking logic](https://github.com/kawser0x/EventSphere/blob/51d52699e15af9c85c840d2cc9a9ae9ee65ef7fb/backend/src/Repositories/BookingRepository.php) to handle both and recognize retries of the same request. I also wrote [five SQL checks](https://github.com/kawser0x/Portfolio/blob/main/public/examples/booking-inventory.test.mjs) for the inventory filters using an in-memory SQLite database.
 
-### ⚙️ Backend & Database
-<p align="left">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge&logo=postman&logoColor=white" alt="REST API" />
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
-</p>
+Next.js · TypeScript · PHP · MySQL &nbsp; [Case study](https://portfolio-k-five.vercel.app/projects/eventsphere) · [Live demo ↗](https://eventsphere-bd.onrender.com/)
 
-### 🧰 Tools & Platforms
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-</p>
+### [CampusChat](https://github.com/kawser0x/CampusChat) · Local network messaging
 
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwindcss,nodejs,express,mongodb,postman,git,github,vscode,vercel" alt="Skills Summary Icons" />
-  </a>
-</p>
+A laptop hosts a chat room and classmates join by scanning a QR code on the same Wi-Fi network. The [Python server](https://github.com/kawser0x/CampusChat/blob/HEAD/server.py) saves each message in SQLite and uses server-sent events to tell connected browsers when to fetch new messages.
 
-<hr />
+Python · SQLite · JavaScript &nbsp; [Try the simulation ↗](https://portfolio-k-five.vercel.app/projects/campuschat)
 
-## 📌 Featured Projects
+## Engineering notes
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏋️ Fitness For Life</h3>
-      <p>A comprehensive web application designed for users to track workouts, monitor fitness goals, and maintain a healthy lifestyle.</p>
-      <ul>
-        <li><strong>Key Features:</strong> Activity tracking, responsive dashboard, user progress analytics, interactive UI.</li>
-        <li><strong>Tech Stack:</strong> React, JavaScript, Tailwind CSS, REST APIs.</li>
-      </ul>
-      <a href="https://github.com/kawser0x/Fitness-For-Life-Client" target="_blank">💻 Code Repository</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📚 StudyNook</h3>
-      <p>An interactive collaborative learning platform designed for students to organize study materials and manage tasks seamlessly.</p>
-      <ul>
-        <li><strong>Key Features:</strong> Study room management, task tracking, collaborative tools, intuitive user interface.</li>
-        <li><strong>Tech Stack:</strong> React, Node.js, Express.js, MongoDB, Tailwind CSS.</li>
-      </ul>
-      <a href="https://github.com/kawser0x/studynook" target="_blank">💻 Code Repository</a>
-    </td>
-  </tr>
-</table>
+- [When does a booking take up space?](https://portfolio-k-five.vercel.app/notes#inventory) How pending, cancelled and completed bookings affect availability.
+- [What a chat client misses when Wi-Fi drops](https://portfolio-k-five.vercel.app/notes#reconnection) A test plan for missing and duplicate messages.
 
-<hr />
+## More work
 
-## 📊 GitHub Analytics
+[Fitness For Life](https://github.com/kawser0x/Fitness-For-Life-Client) pairs class bookings with Stripe Checkout. [StudyNook](https://github.com/kawser0x/studynook) checks for overlapping study room reservations. I also practice algorithms in C++ and track my [contest history and GitHub activity](https://portfolio-k-five.vercel.app/about#github).
 
-<div align="center">
-  <table border="0">
-    <tr>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=kawser0x&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Kawser's GitHub Stats" height="165" />
-      </td>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kawser0x&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
-      </td>
-    </tr>
-  </table>
+---
 
-  <br />
-
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kawser0x&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
-<hr />
-
-## 📫 Connect & Collaborate
-
-<p align="center">
-  Let's connect and build something awesome together!
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/kawser-ahamad-09k/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.facebook.com/2004kawser" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kawserswe@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
-
-<p align="center">
-  ⚡ <em>Open to Full-Time, Contract, and Open Source Full-Stack Web Development Opportunities.</em>
-</p>
+I’m open to full-time roles, contract projects and open-source collaboration. [Get in touch](https://portfolio-k-five.vercel.app/contact) or email **kawserswe@gmail.com**.
