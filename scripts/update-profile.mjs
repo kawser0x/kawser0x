@@ -121,7 +121,41 @@ async function codeforces() {
   ]);
 }
 
-const jobs = {github, languages:languageChart, codeforces};
+async function heatmap() {
+  const {calendar} = await activity;
+  const {days, total} = calendar.data;
+  const start = Date.parse(days[0]?.date);
+  const end = days.at(-1)?.date;
+  const colors = ['#223745','#0e604c','#13956a','#32c78b','#74f5b4'];
+  if (calendar.stale || days.length < 365 || days.length > 371 ||
+      end !== new Date().toISOString().slice(0,10) ||
+      days.some(({date,count,level},i) => Date.parse(date) !== start + i*86400000 ||
+        !Number.isInteger(count) || count < 0 || !Number.isInteger(level) || !colors[level]) ||
+      days.reduce((sum,d)=>sum+d.count,0) !== total)
+    throw new Error('Incomplete rolling GitHub calendar');
+
+  const offset = new Date(start).getUTCDay();
+  const weeks = Math.ceil((offset+days.length)/7);
+  const step = 636/weeks;
+  const title = total + ' contributions in the last year';
+  const items = [label(20,32,title,19,mint,'start',700)];
+  ['Mon','Wed','Fri'].forEach((day,i)=>items.push(label(11,89+i*24,day,12)));
+  days.forEach(({date,level},i)=>{
+    const week = Math.floor((offset+i)/7);
+    const x = Math.round(47+week*step);
+    const y = 68+((offset+i)%7)*12;
+    if (date.endsWith('-01') && week < weeks-1) {
+      const month = new Date(date).toLocaleString('en',{month:'short',timeZone:'UTC'});
+      items.push(label(x,58,month,12));
+    }
+    items.push(`<rect x="${x}" y="${y}" width="10" height="10" rx="2" fill="${colors[level]}"/>`);
+  });
+  items.push(label(20,177,days[0].date+' – '+end,13),label(533,177,'Less',13),label(647,177,'More',13));
+  colors.forEach((color,i)=>items.push(bar(571+i*14,167,11,11,color)));
+  return card(700,194,title,items);
+}
+
+const jobs = {github, heatmap, languages:languageChart, codeforces};
 const results = await Promise.allSettled(Object.entries(jobs).map(async ([name,render])=>{
   const svg = await render();
   writeFileSync('charts/'+name+'.svg',svg);
