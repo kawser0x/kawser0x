@@ -1,25 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="345" height="212" viewBox="0 0 345 212" role="img" aria-label="Codeforces · 106 solved · Rating 999 · Peak 1188">
+<svg xmlns="http://www.w3.org/2000/svg" width="345" height="252" viewBox="0 0 345 252" role="img" aria-label="Codeforces · 106 solved · Rating 999 · Peak 1188">
 <title>Codeforces · 106 solved · Rating 999 · Peak 1188</title>
-<rect width="100%" height="100%" rx="16" fill="#0e1d2a"/>
+<defs>
+    <linearGradient id="night" x2="1" y2=".65"><stop stop-color="#13273a"/><stop offset="1" stop-color="#091520"/></linearGradient>
+    <linearGradient id="active" x2=".9" y2="1"><stop stop-color="#153f43"/><stop offset="1" stop-color="#0d2933"/></linearGradient>
+</defs>
+  <rect x=".5" y=".5" width="344" height="251" rx="16" fill="url(#night)" stroke="#263c50"/>
 <g font-family="Arial, sans-serif">
-<text x="20" y="31" font-size="18" fill="#82baff" text-anchor="start" font-weight="700">Codeforces</text>
-<text x="20" y="53" font-size="14" fill="#b0c4d5" text-anchor="start" font-weight="500">106 problems solved</text>
-<text x="20" y="81" font-size="16" fill="#f4f8ff" text-anchor="start" font-weight="500">Rating 999</text>
-<text x="325" y="81" font-size="15" fill="#b0c4d5" text-anchor="end" font-weight="500">Peak 1188</text>
-<polyline points="20,161 48,142 75,129 103,116 131,113 159,115 186,99 214,107 242,105 270,108 297,112 325,113" stroke="#82baff" stroke-width="3" fill="none" stroke-linejoin="round"/>
-<circle cx="20" cy="161" r="3" fill="#82baff"/>
-<circle cx="48" cy="142" r="3" fill="#82baff"/>
-<circle cx="75" cy="129" r="3" fill="#82baff"/>
-<circle cx="103" cy="116" r="3" fill="#82baff"/>
-<circle cx="131" cy="113" r="3" fill="#82baff"/>
-<circle cx="159" cy="115" r="3" fill="#82baff"/>
-<circle cx="186" cy="99" r="3" fill="#82baff"/>
-<circle cx="214" cy="107" r="3" fill="#82baff"/>
-<circle cx="242" cy="105" r="3" fill="#82baff"/>
-<circle cx="270" cy="108" r="3" fill="#82baff"/>
-<circle cx="297" cy="112" r="3" fill="#82baff"/>
-<circle cx="325" cy="113" r="3" fill="#82baff"/>
-<text x="20" y="194" font-size="13" fill="#b0c4d5" text-anchor="start" font-weight="500">First contest</text>
-<text x="325" y="194" font-size="13" fill="#b0c4d5" text-anchor="end" font-weight="500">Latest</text>
+<defs><linearGradient id="area" x2="0" y2="1"><stop stop-color="#56e4c4" stop-opacity=".36"/><stop offset="1" stop-color="#82baff" stop-opacity=".02"/></linearGradient>
+    <linearGradient id="trend"><stop stop-color="#82baff"/><stop offset="1" stop-color="#56e4c4"/></linearGradient></defs>
+<rect x="18" y="25" width="6" height="12" rx="4" fill="#ffcb75"/>
+<rect x="27" y="16" width="6" height="21" rx="4" fill="#82baff"/>
+<rect x="36" y="21" width="6" height="16" rx="4" fill="#ff8080"/>
+<text x="54" y="35" font-size="20" fill="#f3f8ff" text-anchor="start" font-weight="700">Codeforces</text>
+<text x="327" y="34" font-size="14" fill="#b0c4d5" text-anchor="end" font-weight="500">12 contests</text>
+<rect x="19" y="51" width="98" height="66" rx="11" fill="#122638" stroke="#82baff" stroke-opacity="0.22"/>
+<text x="68" y="81" font-size="24" fill="#82baff" text-anchor="middle" font-weight="700">106</text>
+<text x="68" y="104" font-size="14" fill="#deebf7" text-anchor="middle" font-weight="500">Solved</text>
+<rect x="123" y="51" width="98" height="66" rx="11" fill="url(#active)" stroke="#56e4c4" stroke-opacity="0.65"/>
+<text x="172" y="81" font-size="24" fill="#56e4c4" text-anchor="middle" font-weight="700">999</text>
+<text x="172" y="104" font-size="14" fill="#deebf7" text-anchor="middle" font-weight="500">Rating</text>
+<rect x="227" y="51" width="98" height="66" rx="11" fill="#122638" stroke="#ffcb75" stroke-opacity="0.22"/>
+<text x="276" y="81" font-size="24" fill="#ffcb75" text-anchor="middle" font-weight="700">1188</text>
+<text x="276" y="104" font-size="14" fill="#deebf7" text-anchor="middle" font-weight="500">Peak rating</text>
+<path d="M20 139H325" stroke="#294052" stroke-dasharray="3 5"/>
+<path d="M20 175H325" stroke="#294052" stroke-dasharray="3 5"/>
+<path d="M20 211H325" stroke="#294052" stroke-dasharray="3 5"/>
+<path d="M20,205 L48,185 L75,171 L103,157 L131,154 L159,156 L186,139 L214,147 L242,146 L270,149 L297,153 L325,154 V213 H20 Z" fill="url(#area)"/>
+<path d="M20,205 L48,185 L75,171 L103,157 L131,154 L159,156 L186,139 L214,147 L242,146 L270,149 L297,153 L325,154" stroke="url(#trend)" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<circle cx="20" cy="205" r="3.6" fill="#82baff" stroke="#102232" stroke-width="1.2"/>
+<circle cx="48" cy="185" r="3.6" fill="#82baff" stroke="#102232" stroke-width="1.2"/>
+<circle cx="75" cy="171" r="3.6" fill="#82baff" stroke="#102232" stroke-width="1.2"/>
+<circle cx="103" cy="157" r="3.6" fill="#82baff" stroke="#102232" stroke-width="1.2"/>
+<circle cx="131" cy="154" r="3.6" fill="#82baff" stroke="#102232" stroke-width="1.2"/>
+<circle cx="159" cy="156" r="3.6" fill="#82baff" stroke="#102232" stroke-width="1.2"/>
+<circle cx="186" cy="139" r="3.6" fill="#ffcb75" stroke="#102232" stroke-width="1.2"/>
+<circle cx="214" cy="147" r="3.6" fill="#82baff" stroke="#102232" stroke-width="1.2"/>
+<circle cx="242" cy="146" r="3.6" fill="#82baff" stroke="#102232" stroke-width="1.2"/>
+<circle cx="270" cy="149" r="3.6" fill="#82baff" stroke="#102232" stroke-width="1.2"/>
+<circle cx="297" cy="153" r="3.6" fill="#82baff" stroke="#102232" stroke-width="1.2"/>
+<circle cx="325" cy="154" r="9" fill="#56e4c4" opacity=".17"/>
+<circle cx="325" cy="154" r="3.6" fill="#56e4c4" stroke="#102232" stroke-width="1.2"/>
+<text x="19" y="235" font-size="13" fill="#b0c4d5" text-anchor="start" font-weight="500">First contest</text>
+<text x="327" y="235" font-size="13" fill="#b0c4d5" text-anchor="end" font-weight="500">Latest</text>
 </g>
 </svg>
