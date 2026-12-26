@@ -14,7 +14,7 @@
     <path d="M5 5v14M5 15Q18 15 18 6"/><circle cx="5" cy="4" r="3" fill="#112638"/><circle cx="18" cy="4" r="3" fill="#112638"/><circle cx="5" cy="20" r="3" fill="#112638"/>
   </g>
 <text x="58" y="38" font-size="23" fill="#f3f8ff" text-anchor="start" font-weight="700">GitHub activity</text>
-<text x="676" y="37" font-size="17" fill="#b0c4d5" text-anchor="end" font-weight="500">Jan 2024 – Dec 25, 2026</text>
+<text x="676" y="37" font-size="17" fill="#b0c4d5" text-anchor="end" font-weight="500">Jan 2024 – Dec 26, 2026</text>
 <rect x="24" y="60" width="212" height="134" rx="14" fill="#122638" stroke="#82baff" stroke-opacity="0.22"/>
       <circle cx="130" cy="88" r="19" fill="#82baff" fill-opacity=".1"/>
       <g transform="translate(118 76)" fill="none" stroke="#82baff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="5"/><path d="M1 12h6m10 0h6"/></g>
